@@ -5,7 +5,7 @@ A jumping spider arena brawler for 2 to 4 players, on one PC or online. Last spi
 ## Download
 
 1. Open [the latest release](../../releases/latest) and download `Pounce.zip`.
-2. Open the zip, drag `Pounce.exe` out, and double-click it. It needs 64-bit Windows.
+2. Open the zip and drag the whole **Pounce** folder out. Keep both files in it together, then double-click `Pounce.exe`. It needs 64-bit Windows.
 3. The game isn't signed, so Windows may show "Windows protected your PC". If you trust where you got it, click **More info**, then **Run anyway**.
 
 ## Play online
